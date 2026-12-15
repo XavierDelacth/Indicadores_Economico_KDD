@@ -1,0 +1,1 @@
+Colocar aqui banco_mundial_bruto.csv, fmi_bruto.csv (gerados por 01_recolha.py) e idh_pnud.csv (download manual do PNUD).
